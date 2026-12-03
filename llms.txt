@@ -2,6 +2,8 @@
 
 > Self-hosted NIP-47 wallet service for LND with invoice-only default capabilities.
 
+Needs: Node.js 22+ or Docker, beside an LND node reachable over REST. The internet for a Nostr relay (set by RELAY). Invoice-only by default; paying is opt-in.
+
 ## Documentation
 
 - [Install and operate](https://github.com/forgesworn/nwc-lnd-bridge/blob/main/README.md): Local setup, wallet permissions and service configuration.

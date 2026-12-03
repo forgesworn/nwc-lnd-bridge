@@ -5,6 +5,8 @@ It listens for kind 23194 requests on a relay, proxies them to LND's REST API,
 and publishes kind 23195 responses. On startup it writes a
 `nostr+walletconnect://` URI to an owner-only file.
 
+**Needs:** Node.js 22+ or Docker, beside an LND node reachable over REST. The internet for a Nostr relay (set by RELAY). Invoice-only by default; paying is opt-in.
+
 It turns any LND, including a mint's node, into a reusable NWC wallet for
 clients like [`@forgesworn/nwc-kit`](https://github.com/forgesworn/nwc-kit)
 and the merchant backend in
